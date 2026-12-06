@@ -98,14 +98,17 @@ Follow these steps to run the project locally on your machine:
    cd Movies-Scope
    
 ### Install dependencies:
-``` Bash
+
+```bash
 flutter pub get
+```
 
 ### Run the application:
-``` Bash
+
+```bash
 flutter run
+```
 
 ### 👨‍💻 Author
-Abd Alghani Soud
-
-GitHub: @abd-alghani-soud
+**Abd Alghani Soud**  
+GitHub: [@abd-alghani-soud](https://github.com/abd-alghani-soud)
