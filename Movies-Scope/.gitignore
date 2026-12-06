@@ -43,3 +43,12 @@ app.*.map.json
 /android/app/debug
 /android/app/profile
 /android/app/release
+
+Dr.Book/
+Nafas-Plus/
+binkoMobile/
+car_app/
+doctor-booking/
+flutter-tdd-bootcamp/
+lirati/
+t_store/
